@@ -1,0 +1,14 @@
+D:\aula01variaveis\bin\Debug\net10.0\aula01variaveis.exe
+D:\aula01variaveis\bin\Debug\net10.0\aula01variaveis.deps.json
+D:\aula01variaveis\bin\Debug\net10.0\aula01variaveis.runtimeconfig.json
+D:\aula01variaveis\bin\Debug\net10.0\aula01variaveis.dll
+D:\aula01variaveis\bin\Debug\net10.0\aula01variaveis.pdb
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.GeneratedMSBuildEditorConfig.editorconfig
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.AssemblyInfoInputs.cache
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.AssemblyInfo.cs
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.csproj.CoreCompileInputs.cache
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.dll
+D:\aula01variaveis\obj\Debug\net10.0\refint\aula01variaveis.dll
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.pdb
+D:\aula01variaveis\obj\Debug\net10.0\aula01variaveis.genruntimeconfig.cache
+D:\aula01variaveis\obj\Debug\net10.0\ref\aula01variaveis.dll
